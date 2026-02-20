@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Hopely Help</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <header>
+            <h1>Hopely Help</h1>
+            <nav>
+                <u1>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#programs">Programs</a></li>
+                </u1>
+            </nav>
+        </header>
+        <section class="hero">
+            <h2>Welcome to Hopely Help!</h2>
+            <p>Built a responsive charity platform, “Hopely Help Is,” focused on donations, event promotion, and social impact awareness</p>
+            <a href="#" class="btn">Donate Now</a>
+        </section>
+        <section id="about" class="about">
+            <h2>About Us</h2>
+            <p>Hopely Help is a platform dedicated to supporting charitable causes and promoting social impact through donations, awareness campaigns, and community engagement.</p>
+        </section>
+        <section id="programs" class="programs">
+            <h2>Our Programs</h2>
+
+            <div class="card">
+                <h3>Education Support</h3>
+                <p>Providing educational resources and scholarships to underprivileged students.</p>
+                </div>
+            <div class="card">
+                <h3>Health Initiatives</h3>
+                <p>Supporting healthcare access and medical aid for those in need.</p>
+                </div>
+            <div class="card">
+                <h3>Food Donation</h3>
+                <p>Organizing food drives and distributing meals to the hungry.</p>
+                </div>
+                </section>
+        <section id="contact" class="contact">
+            <h2>Contact Us</h2>
+            <p>Email: info@hopelyhelp.org</p>
+            <p>Phone: +91 1234567890</p>
+            <p>Address: 123 Charity Lane, XYZ City, Country</p>
+            </section>
+        header {
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #333;
+    display: flex;
+}
+nav ul li a:hover {
+    color:bisque;
+}
+
+.hero-section {
+    background-image: url("C:\full stack\Charity-Website\images\img 1.jpg");
+}
+
+.btn:hover {
+    background-image:"C:\full stack\Charity-Website\images\img 2.jpg"
+}
+
+/*About*/
+.about, .contact {
+    padding: 50px;
+    text-align: center;
+}
+
+.programs{
+    background-blend-mode: darken;
+    padding: 50px;
+    text-align: center;
+}
+
+.card{
+    background: #333;
+    padding: 20px;
+    margin: 20px;
+    width: 250px;
+}
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+        <footer>
+            <p>&copy; 2024 Hopely Help. All rights reserved.</p>
+            </footer>
+            </body>
+            </html>
+            

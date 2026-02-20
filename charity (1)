@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Hopely Help</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <header>
+            <h1>Hopely Help</h1>
+            <nav>
+                <u1>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#programs">Programs</a></li>
+                </u1>
+            </nav>
+        </header>
+        <section class="hero">
+            <h2>Welcome to Hopely Help!</h2>
+            <p>Built a responsive charity platform, “Hopely Help Is,” focused on donations, event promotion, and social impact awareness</p>
+            <a href="#" class="btn">Donate Now</a>
+        </section>
+        <section id="about" class="about">
+            <h2>About Us</h2>
+            <p>Hopely Help is a platform dedicated to supporting charitable causes and promoting social impact through donations, awareness campaigns, and community engagement.</p>
+        </section>
+        <section id="programs" class="programs">
+            <h2>Our Programs</h2>
+
+            <div class="card">
+                <h3>Education Support</h3>
+                <p>Providing educational resources and scholarships to underprivileged students.</p>
+                </div>
+            <div class="card">
+                <h3>Health Initiatives</h3>
+                <p>Supporting healthcare access and medical aid for those in need.</p>
+                </div>
+            <div class="card">
+                <h3>Food Donation</h3>
+                <p>Organizing food drives and distributing meals to the hungry.</p>
+                </div>
+                </section>
+        <section id="contact" class="contact">
+            <h2>Contact Us</h2>
+            <p>Email: info@hopelyhelp.org</p>
+            <p>Phone: +91 1234567890</p>
+            <p>Address: 123 Charity Lane, XYZ City, Country</p>
+            </section>
+        <footer>
+            <p>&copy; 2024 Hopely Help. All rights reserved.</p>
+            </footer>
+            <!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+            </html>
+            
